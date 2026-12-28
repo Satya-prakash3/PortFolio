@@ -32,7 +32,7 @@
       "detail": "Live-event scale supported"
     },
     {
-      "value": "2+",
+      "value": "3+",
       "label": "Years Backend Development",
       "detail": "Professional engineering experience"
     },
@@ -42,7 +42,7 @@
       "detail": "Identity and access platform integration"
     },
     {
-      "value": "30+",
+      "value": "50+",
       "label": "Secured APIs Developed",
       "detail": "API design, review and hardening"
     }
@@ -72,13 +72,7 @@
     },
     {
       "name": "Data & asynchronous systems",
-      "items": [
-        "MySQL",
-        "PostgreSQL",
-        "MongoDB",
-        "Redis",
-        "Celery"
-      ]
+      "items": ["MySQL", "PostgreSQL", "MongoDB", "Redis", "Celery"]
     },
     {
       "name": "Systems & delivery",
@@ -93,12 +87,7 @@
     },
     {
       "name": "Security labs & tooling",
-      "items": [
-        "Kali Linux",
-        "Nmap",
-        "Wireshark",
-        "Burp Suite"
-      ]
+      "items": ["Kali Linux", "Nmap", "Wireshark", "Burp Suite"]
     }
   ],
   "work": [
@@ -178,35 +167,21 @@
       "title": "Role-based consent management design",
       "description": "Worked through consent requirements for User, Coordinator, and PMU Manager workflows, including profile data, exam enrollment, coordinator uploads, and report review.",
       "impact": "Mapped consent capture to the data-collection workflows",
-      "tags": [
-        "Consent lifecycle",
-        "Role-based workflows",
-        "Django"
-      ]
+      "tags": ["Consent lifecycle", "Role-based workflows", "Django"]
     },
     {
       "category": "SYSTEMS RESEARCH",
       "title": "Linux From Scratch build",
       "description": "Built a Linux distribution from source to learn toolchain bootstrapping, kernel configuration, and init system setup.",
       "impact": "Deepened OS internals and system-level debugging skills",
-      "tags": [
-        "LFS",
-        "Kernel",
-        "Toolchain",
-        "System programming"
-      ]
+      "tags": ["LFS", "Kernel", "Toolchain", "System programming"]
     },
     {
       "category": "SECURITY LABS",
       "title": "Cybersecurity hands-on labs",
       "description": "Practical learning with Kali Linux, Nmap reconnaissance, Wireshark traffic analysis, and Burp Suite testing; Pre Security & Cyber Security 101 certificates.",
       "impact": "Applied offensive and defensive security fundamentals",
-      "tags": [
-        "Kali",
-        "Nmap",
-        "Wireshark",
-        "Burp Suite"
-      ]
+      "tags": ["Kali", "Nmap", "Wireshark", "Burp Suite"]
     }
   ],
   "projects": [
@@ -215,93 +190,44 @@
       "kind": "Development platform",
       "description": "An online code sandbox environment for rapid prototyping and sharing. Explore implementation details and current project status.",
       "href": "https://github.com/Satya-prakash3/CodeSandbox",
-      "tags": [
-        "Frontend",
-        "Developer Tools"
-      ]
+      "tags": ["Frontend", "Developer Tools"]
     },
     {
       "name": "TaxBridge",
       "kind": "Backend project",
       "description": "A tax processing and integration backend. See the repository for its architecture, endpoints, and technology choices.",
       "href": "https://github.com/Satya-prakash3/TaxBridge",
-      "tags": [
-        "API",
-        "Backend",
-        "Finance"
-      ]
+      "tags": ["API", "Backend", "Finance"]
     },
     {
       "name": "Network-Bandwidth-Monitor",
       "kind": "Systems utility",
       "description": "A utility project focused on monitoring network bandwidth and performance.",
       "href": "https://github.com/Satya-prakash3/Network-Bandwidth-Monitor",
-      "tags": [
-        "Python",
-        "Networking"
-      ]
+      "tags": ["Python", "Networking"]
     },
     {
       "name": "Linux From Scratch",
       "kind": "Systems Building",
       "description": "Built a complete Linux distribution from source to understand the operating system internals and bootstrapping process.",
       "href": "#",
-      "tags": [
-        "LFS",
-        "Kernel",
-        "Toolchain",
-        "System Programming"
-      ]
+      "tags": ["LFS", "Kernel", "Toolchain", "System Programming"]
     },
     {
       "name": "Cybersecurity Learning & Labs",
       "kind": "Security research",
       "description": "Hands-on learning in offensive and defensive security with practical labs and tooling.",
       "href": "#",
-      "tags": [
-        "Kali",
-        "Nmap",
-        "Wireshark",
-        "Burp Suite",
-        "OWASP"
-      ]
+      "tags": ["Kali", "Nmap", "Wireshark", "Burp Suite", "OWASP"]
     }
   ],
   "navigation": [
-    [
-      "overview",
-      "Overview",
-      "\u2302"
-    ],
-    [
-      "about",
-      "About",
-      "\u25c8"
-    ],
-    [
-      "experience",
-      "Experience",
-      "\u25a4"
-    ],
-    [
-      "security",
-      "Security work",
-      "\u25c7"
-    ],
-    [
-      "projects",
-      "Projects",
-      "\u2318"
-    ],
-    [
-      "toolkit",
-      "Technical toolkit",
-      "\u25a6"
-    ],
-    [
-      "contact",
-      "Contact",
-      "\u2197"
-    ]
+    ["overview", "Overview", "\u2302"],
+    ["about", "About", "\u25c8"],
+    ["experience", "Experience", "\u25a4"],
+    ["security", "Security work", "\u25c7"],
+    ["projects", "Projects", "\u2318"],
+    ["toolkit", "Technical toolkit", "\u25a6"],
+    ["contact", "Contact", "\u2197"]
   ]
 }

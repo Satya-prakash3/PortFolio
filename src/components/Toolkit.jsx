@@ -1,23 +1,60 @@
-import React from "react";
-import SectionHeading from "./SectionHeading";
-import TechBadge from "./TechBadge";
-import techDefs from "../content/techDefinitions.json";
-
+import { useState } from "react";
+import defs from "../content/techDefinitions.json";
+import { ChevronRight } from "lucide-react";
 export default function Toolkit({ capabilities }) {
+  const [group, choose] = useState(capabilities[0]);
+  const [item, select] = useState(group.items[0]);
   return (
-    <section id="toolkit" className="scroll-mt-24 border-t border-white/[0.07] py-12">
-      <SectionHeading eyebrow="Technical toolkit" title="Tools I work with" subtitle="Hover or tap a technology to see what it is and how I’ve used it in real projects." />
-      <div className="grid gap-3 sm:grid-cols-2">
-        {capabilities.map((group) => (
-          <article key={group.name} className="rounded-xl border border-white/[0.08] bg-white/[0.025] p-5 transition hover:border-teal-300/20 hover:shadow-[0_0_20px_rgba(20,184,166,0.08)]">
-            <h3 className="text-sm font-semibold text-white">{group.name}</h3>
-            <div className="mt-4 flex flex-wrap gap-2">
-              {group.items.map((item) => (
-                <TechBadge key={item} name={item} definition={techDefs[item]} />
-              ))}
-            </div>
-          </article>
-        ))}
+    <section id="toolkit">
+      <div className="label">05 / Skills</div>
+      <h2>Engineering toolkit</h2>
+      <div className="split tools">
+        <div>
+          {capabilities.map((g) => (
+            <button
+              key={g.name}
+              aria-pressed={g === group}
+              onClick={() => {
+                choose(g);
+                select(g.items.find((t) => defs[t]));
+              }}
+            >
+              {g.name}
+              <ChevronRight />
+            </button>
+          ))}
+        </div>
+        <div className="panel">
+          <div className="tags">
+            {group.items.map((t) =>
+              defs[t] ? (
+                <button
+                  key={t}
+                  aria-pressed={t === item}
+                  onClick={() => select(t)}
+                >
+                  {t}
+                </button>
+              ) : (
+                <span key={t}>{t}</span>
+              ),
+            )}
+          </div>
+          <div aria-live="polite">
+            <h3>{item || group.name}</h3>
+            {item ? (
+              <>
+                <p>{defs[item].what}</p>
+                <p>{defs[item].how}</p>
+              </>
+            ) : (
+              <p>
+                I use these tools in hands-on security labs for network
+                discovery, traffic analysis and web application testing.
+              </p>
+            )}
+          </div>
+        </div>
       </div>
     </section>
   );
