@@ -200,10 +200,10 @@
       "tags": ["API", "Backend", "Finance"]
     },
     {
-      "name": "Network-Bandwidth-Monitor",
+      "name": "Byte Glance",
       "kind": "Systems utility",
-      "description": "A utility project focused on monitoring network bandwidth and performance.",
-      "href": "https://github.com/Satya-prakash3/Network-Bandwidth-Monitor",
+      "description": "A lightweight desktop overlay for Windows and Linux that shows live download and upload speeds.",
+      "href": "https://github.com/Satya-prakash3/ByteGlance",
       "tags": ["Python", "Networking"]
     },
     {
